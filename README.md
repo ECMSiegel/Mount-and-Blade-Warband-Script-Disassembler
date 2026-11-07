@@ -2,7 +2,11 @@
 
 **Explore Warband’s compiled scripts without the original source.**
 
-Find the logic behind a feature, trace its dependencies, and compare implementations across mods. This Python toolkit reads the compiled `.txt` files shipped with Warband modules and turns numeric instructions into named operations, call graphs, and reports.
+I built this toolkit to understand how Warband mods work: find the logic behind a feature, trace its dependencies, and compare implementations across mods. I use it to turn the compiled `.txt` files shipped with modules into named operations, call graphs, and reports.
+
+The toolkit is **free and open source under MIT**, runs locally with Python, and has no third-party runtime dependencies.
+
+[Get started](#quick-start) · [Try a worked example](docs/RECIPES.md) · [Command reference](docs/REFERENCE.md)
 
 ## Quick start
 
@@ -130,7 +134,7 @@ Before changing a shared variable, you can identify the scripts and dialogue blo
 
 ## Engineering highlights
 
-The engineering problem is to make compiled game logic inspectable while preserving its representation and identifying dependencies across independently built modules.
+I wanted to make compiled game logic inspectable while preserving its representation and identifying dependencies across independently built modules.
 
 ```text
 Compiled module files → parsed blocks and operands → named operations and indexes
